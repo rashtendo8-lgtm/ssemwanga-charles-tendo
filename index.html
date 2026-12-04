@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#101b2d">
+<meta name="description" content="The personal autobiography of Ssemwanga Charles Tendo.">
+<title>Ssemwanga Charles Tendo | Autobiography</title>
+<style>
+  :root{
+    --ink:#172337; --muted:#64748b; --navy:#101b2d; --blue:#244b70;
+    --gold:#c49a55; --paper:#fbfaf7; --line:#e7e2d9; --white:#fff;
+    --serif: Georgia, "Times New Roman", serif;
+    --sans: "Segoe UI", Arial, sans-serif;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:#e9edf1;color:var(--ink);font-family:var(--sans);line-height:1.75}
+  .page{max-width:1120px;margin:34px auto;background:var(--paper);box-shadow:0 22px 70px #14203320;overflow:hidden}
+  .hero{position:relative;min-height:620px;background:linear-gradient(115deg,#101b2df2 0%,#172b43e8 55%,#172b43b8 100%),radial-gradient(circle at 80% 20%,#55718d 0,#172b43 60%);color:white;padding:74px 8.5% 70px;display:flex;flex-direction:column;justify-content:space-between}
+  .hero:after{content:"";position:absolute;inset:22px;border:1px solid #ffffff35;pointer-events:none}
+  .eyebrow{letter-spacing:.25em;text-transform:uppercase;font-size:.72rem;color:#e0c18e;font-weight:700}
+  .hero h1{font:normal clamp(3rem,7vw,6rem)/.98 var(--serif);max-width:760px;margin:28px 0 20px;letter-spacing:-.045em}
+  .hero h1 span{display:block;color:#dfbd83;font-style:italic}
+  .hero .intro{font:1.12rem/1.8 var(--serif);color:#e4e9ef;max-width:570px}
+  .hero-bottom{display:flex;align-items:end;justify-content:space-between;gap:28px;margin-top:48px}
+  .hero-meta{font-size:.78rem;letter-spacing:.13em;text-transform:uppercase;color:#d6dce5}
+  .hero-meta strong{display:block;color:#fff;font-size:1rem;letter-spacing:.04em;margin-top:6px}
+  .portrait{width:190px;height:230px;flex:0 0 190px;border:1px solid #dfbd83aa;background:#ffffff0d;position:relative;padding:8px}
+  .portrait:before{content:"";position:absolute;inset:8px;border:1px solid #dfbd8370;pointer-events:none;z-index:1}
+  .portrait img{width:100%;height:100%;display:block;object-fit:cover}
+  main{padding:0 8.5% 80px}
+  .quote{margin:0 -9.3%;padding:36px 9.3%;background:#f1eee7;border-bottom:1px solid var(--line);font:italic 1.5rem/1.5 var(--serif);color:#41546a}
+  .quote small{display:block;margin-top:12px;font:700 .68rem var(--sans);letter-spacing:.2em;text-transform:uppercase;color:var(--gold)}
+  section{padding:62px 0 12px;border-bottom:1px solid var(--line)}
+  .section-top{display:flex;align-items:baseline;gap:18px;margin-bottom:24px}
+  .number{font:italic 1.05rem var(--serif);color:var(--gold)}
+  h2{font:normal clamp(1.8rem,4vw,2.55rem)/1.15 var(--serif);margin:0;color:var(--navy)}
+  h3{font:normal 1.25rem var(--serif);color:var(--blue);margin:0 0 8px}
+  p{margin:0 0 16px;color:#465366}
+  .lead{font:1.12rem/1.9 var(--serif);color:#35465b}
+  .nameplate{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:28px}
+  .fact{padding:18px 20px;background:#fff;border:1px solid var(--line)}
+  .fact label{display:block;font-size:.66rem;letter-spacing:.16em;text-transform:uppercase;color:var(--gold);font-weight:700;margin-bottom:5px}
+  .fact strong{font:1.05rem var(--serif);color:var(--navy);font-weight:normal}
+  .timeline{position:relative;margin:28px 0 0 8px;padding-left:28px;border-left:1px solid #d8c7a8}
+  .entry{position:relative;padding:0 0 26px 12px}
+  .entry:before{content:"";position:absolute;width:9px;height:9px;border-radius:50%;background:var(--gold);left:-33px;top:8px;box-shadow:0 0 0 4px var(--paper)}
+  .entry .period{font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;color:#a27b40;font-weight:700}
+  .entry p{margin:5px 0 0}
+  .school-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:25px}
+  .school{background:white;border:1px solid var(--line);padding:18px 20px}
+  .school .period{font-size:.7rem;color:#a27b40;letter-spacing:.1em;font-weight:700}
+  .school h3{margin:5px 0 0}
+  .image-slot{margin:24px 0;overflow:hidden;border:1px solid #d8c7a8;background:#f5f1e8;min-height:190px}
+  .image-slot img{display:block;width:100%;height:340px;object-fit:cover}
+  .image-slot.tall img{height:390px}
+  .two-col{display:grid;grid-template-columns:1fr 1fr;gap:34px}
+  .highlight{border-left:3px solid var(--gold);padding:4px 0 4px 20px;margin:22px 0}
+  .highlight p{font:italic 1.2rem/1.6 var(--serif);color:#40536a}
+  .achievement-list{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:24px}
+  .achievement{padding:18px;background:#fff;border:1px solid var(--line);font:1rem/1.55 var(--serif);color:#35465b}
+  .achievement b{display:block;font:700 .66rem var(--sans);letter-spacing:.13em;text-transform:uppercase;color:var(--gold);margin-bottom:7px}
+  .closing{background:var(--navy);color:#fff;margin:65px -9.3% 0;padding:55px 9.3% 48px}
+  .closing h2{color:#fff;margin-bottom:16px}
+  .closing p{color:#d5dce5;max-width:760px}
+  .signature{font:italic 1.45rem var(--serif);color:#dfbd83;margin-top:25px}
+  footer{padding:25px 8.5%;display:flex;justify-content:space-between;gap:20px;color:#8b929b;font-size:.68rem;letter-spacing:.12em;text-transform:uppercase}
+  @media(max-width:700px){
+    .page{margin:0;box-shadow:none}
+    .hero{min-height:660px;padding:54px 8% 44px}
+    .hero:after{inset:12px}
+    .hero-bottom{align-items:start;flex-direction:column-reverse}
+    .portrait{width:145px;height:170px;flex-basis:170px}
+    main{padding:0 8% 55px}
+    .quote{margin:0 -8%;padding:30px 8%;font-size:1.25rem}
+    section{padding:46px 0 8px}
+    .nameplate,.school-grid,.two-col,.achievement-list{grid-template-columns:1fr}
+    .image-slot img{height:260px}
+    .image-slot.tall img{height:300px}
+    .closing{margin:48px -8% 0;padding:42px 8%}
+    footer{padding:22px 8%;flex-direction:column}
+  }
+  @media print{
+    body{background:white}.page{margin:0;max-width:none;box-shadow:none}
+    .hero,.closing{print-color-adjust:exact;-webkit-print-color-adjust:exact}
+    section{break-inside:avoid}
+  }
+</style>
+</head>
+<body>
+<div class="page">
+  <header class="hero">
+    <div>
+      <div class="eyebrow">A personal autobiography</div>
+      <h1>Ssemwanga <span>Charles Tendo</span></h1>
+      <p class="intro">A story of beginnings, changing dreams, enduring lessons and the determination to keep becoming.</p>
+    </div>
+    <div class="hero-bottom">
+      <div class="hero-meta">Born<strong>16 May 2006 · Nsambya Hospital</strong><br><br>Personal record<strong>Life, education &amp; aspirations</strong></div>
+      <div class="portrait">
+        <img src="images/main-portrait.jpg" alt="Portrait of Ssemwanga Charles Tendo">
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <div class="quote">
+      Every life is a work in progress. Mine is a journey shaped by people, places, challenges and the courage to keep moving forward.
+      <small>My guiding perspective</small>
+    </div>
+
+    <section>
+      <div class="section-top"><span class="number">01</span><h2>My beginnings</h2></div>
+      <p class="lead">My name is <strong>Ssemwanga Charles Tendo</strong>. I have been known by different names and nicknames at various stages of my life, including Elvis, Land lord and Kalooli, while Charles remains one of the names by which I am recognised.</p>
+      <p>I was born on 16 May 2006 at Nsambya Hospital. My parents are Ms Namutebi Racheal and Mr Anselm Kimbowa. Their place in my story is part of the foundation from which my life began.</p>
+      <div class="nameplate">
+        <div class="fact"><label>Full name</label><strong>Ssemwanga Charles Tendo</strong></div>
+        <div class="fact"><label>Date of birth</label><strong>16 May 2006</strong></div>
+        <div class="fact"><label>Place of birth</label><strong>Nsambya Hospital</strong></div>
+        <div class="fact"><label>Also known as</label><strong>Elvis · Kalooli · Charles</strong></div>
+      </div>
+    </section>
+
+    <section>
+      <div class="section-top"><span class="number">02</span><h2>Growing up &amp; the places I call home</h2></div>
+      <p class="lead">My earliest years were spent close to family. As a toddler, I lived with my mother and sister in Namugongo, near the Anglican Martyrs Shrine.</p>
+      <p>In 2015, our family moved to our home in Mbalwa, Namugongo, where I have continued to live. These places are more than locations on a map: they are part of the background to my memories, growth and identity.</p>
+      <div class="image-slot tall">
+        <img src="images/childhood-memories.jpg" alt="Childhood memories and family life">
+      </div>
+    </section>
+
+    <section>
+      <div class="section-top"><span class="number">03</span><h2>My educational journey</h2></div>
+      <p class="lead">Education has been one of the most important chapters of my development. I began school in kindergarten in 2010, proceeded to primary school in 2013, and joined secondary school in 2020.</p>
+      <div class="school-grid">
+        <div class="school"><span class="period">2010–2014</span><h3>Namugongo View Pre- and Primary School</h3></div>
+        <div class="school"><span class="period">2015–2016</span><h3>Ducklings Nursery and Primary School</h3></div>
+        <div class="school"><span class="period">2016–2019</span><h3>Mpigi Central Primary School</h3></div>
+        <div class="school"><span class="period">2020–2024</span><h3>Central College, Mityana</h3><p>O-Level education</p></div>
+        <div class="school"><span class="period">2025–2026</span><h3>Midland High School, Kawempe</h3><p>A-Level education</p></div>
+      </div>
+      <div class="image-slot">
+        <img src="images/school-photo.jpg" alt="School photograph">
+      </div>
+    </section>
+
+    <section>
+      <div class="section-top"><span class="number">04</span><h2>Dreams, interests &amp; the future</h2></div>
+      <p class="lead">Like many young people, my ambitions have changed as I have grown, learned more about the world and discovered new interests. Each dream has represented a different way I hoped to contribute and make a difference.</p>
+      <div class="timeline">
+        <div class="entry"><span class="period">Early childhood</span><h3>The dream of flying</h3><p>One of my earliest ambitions was to become a pilot.</p></div>
+        <div class="entry"><span class="period">As I grew older</span><h3>Exploring different professions</h3><p>My interests expanded to include law, engineering, medicine and the priesthood.</p></div>
+        <div class="entry"><span class="period">A developing ambition</span><h3>Cardiology and service</h3><p>At one stage, I became interested in becoming a cardiologist, reflecting my growing curiosity about medicine and the human body.</p></div>
+        <div class="entry"><span class="period">Present interest</span><h3>Technology &amp; web design</h3><p>I am currently developing a passion for web designing, an interest that began when I was around eighteen. It has opened a new direction for creativity, problem-solving and building useful things through technology.</p></div>
+      </div>
+      <div class="image-slot">
+        <img src="images/interests-photo.jpg" alt="Interests, goals and aspirations">
+      </div>
+    </section>
+
+    <section>
+      <div class="section-top"><span class="number">05</span><h2>Challenges that shaped me</h2></div>
+      <p class="lead">My journey has not been without difficult seasons. Some experiences have tested my strength, changed my outlook and reminded me that life can bring unexpected turns.</p>
+      <p>Among the challenges I have faced are leaving my first school, the loss of my aunt in 2019, and the disruption to education caused by the COVID-19 period between 2020 and 2022. In 2025, I also experienced the loss of my mother, a deeply significant event in my life.</p>
+      <p>These chapters form part of my story. They have taught me to value the people around me, appreciate the time I have, and approach the future with reflection and determination.</p>
+      <div class="highlight"><p>“My story includes difficult chapters, but it is not defined by difficulty alone. I continue to learn, grow and build towards the life I hope to create.”</p></div>
+      <div class="image-slot">
+        <img src="images/people-and-memories.jpg" alt="People and meaningful memories">
+      </div>
+    </section>
+
+    <section>
+      <div class="section-top"><span class="number">06</span><h2>Achievements &amp; personal growth</h2></div>
+      <p class="lead">I value achievement not only as a collection of results, but also as evidence of effort, consistency and the willingness to keep improving.</p>
+      <div class="achievement-list">
+        <div class="achievement"><b>Primary education</b>Recorded 8 aggregates in Primary Seven.</div>
+        <div class="achievement"><b>O-Level education</b>Achieved 4 A grades and 5 B grades in Senior Four.</div>
+        <div class="achievement"><b>Academic ambition</b>Continuing to pursue stronger performance and higher goals in Senior Six.</div>
+        <div class="achievement"><b>Personal development</b>Working on spiritual growth, mindset development and meaningful friendships.</div>
+      </div>
+      <p style="margin-top:22px">I also appreciate the value of good company and friendships that bring encouragement, positive influence and mutual benefit. Beyond academics, I want to keep developing character, faith, discipline and a constructive outlook on life.</p>
+    </section>
+
+    <section>
+      <div class="section-top"><span class="number">07</span><h2>The person I am becoming</h2></div>
+      <p class="lead">I see my life as a continuing journey of discovery. My experiences have introduced me to different environments, ideas and responsibilities. My interests may continue to evolve, but I want the values behind my ambitions to remain steady: learning, service, creativity, faith and personal growth.</p>
+      <p>I look forward to using education and technology to create opportunities, solve problems and make a positive contribution wherever my path leads. I know there is still much to learn, and I welcome the work that comes with becoming a better version of myself.</p>
+    </section>
+
+    <div class="closing">
+      <div class="eyebrow">Looking ahead</div>
+      <h2>My story is still being written.</h2>
+      <p>The pages behind me hold my beginnings, lessons and memories. The pages ahead hold possibilities I have yet to discover. With gratitude for the journey so far and hope for what lies ahead, I continue to write my story—one decision, one lesson and one achievement at a time.</p>
+      <div class="signature">Ssemwanga Charles Tendo</div>
+    </div>
+  </main>
+  <footer><span>Personal autobiography</span><span>Ssemwanga Charles Tendo · 2026</span></footer>
+</div>
+</body>
+</html>
